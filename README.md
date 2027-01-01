@@ -15,7 +15,7 @@ I bring a background in behavioral health, patient care, and healthcare administ
 | Foundations of Cybersecurity | October 20, 2026 | — |
 | Play It Safe: Manage Security Risks | October 27, 2026 | 96.43% |
 | Connect and Protect: Networks and Network Security | December 3, 2026 | 92.28% |
-| Tools of the Trade: Linux and SQL | In progress | — |
+| Tools of the Trade: Linux and SQL | January 1, 2027 | 88.40% |
 
 ## Portfolio Projects
 
@@ -34,7 +34,7 @@ Created and managed users and groups, assigned group membership, and transferred
 ## Technical Skills
 
 - **Linux:** command-line navigation, file management, `grep`, file permissions (`chmod`), user and group management, `man` / `whatis` / `apropos`
-- **SQL (MariaDB):** `SELECT` / `FROM` / `WHERE`, `LIKE` and wildcards, comparison operators, `BETWEEN`, AND / OR / NOT filters for security investigations
+- **SQL (MariaDB):** `SELECT` / `FROM` / `WHERE`, `LIKE` and wildcards, comparison operators, `BETWEEN`, AND / OR / NOT filters, INNER / LEFT / RIGHT / FULL OUTER joins, aggregate functions (COUNT, AVG, SUM) for security investigations
 - **Security frameworks:** NIST Cybersecurity Framework — Identify, Protect, Detect, Respond, Recover
 - **Networking:** network structure and security fundamentals
 - **Healthcare administration:** patient access, admissions, insurance verification, medical billing and coding (CBCS)
